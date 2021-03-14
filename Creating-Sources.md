@@ -6,7 +6,7 @@ If you'd like to know how to create sources from within Foundry check out the [G
 Before you begin creating your first source be aware of the following things: the module is very picky over which fields to allow and which not. Make sure you set up your file in a way that doesn't cause the module trouble, which is exactly what I'll be explaining here. Second, ids and ownership of cards aren't imported or exported by the module. This is to assure that no issues come up like a deck not being usable due to a card having an owner id set to that of a non-existing player. All other options you can change freely.
 
 ## Base Template
-You can either create your file from scratch or use the base template that you can download ~~here~~.
+You can either create your file from scratch or use the base template that you can download [here](https://github.com/EvaTheDM/mildly-magical-inspiration/blob/v.2.0.0/.github/wiki/creating_sources/source_template.json).
 
 ## Creating a basic setup
 A valid source file is nothing more but a simple JSON-file. On the most basic level it consists of three keys: *title*, *author*, *cards*. The *author* field doesn't have much use at the moment, other than being there but it felt right to include it. The *title* and *author* need to be *string* values while the importer expects the *cards* value to be an array. If you are writing your template from scratch you could start with something like this:
