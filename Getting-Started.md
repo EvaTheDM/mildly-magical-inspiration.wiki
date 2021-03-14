@@ -23,9 +23,9 @@ To create a source you can either upload a *\*.json* file or create a source fro
 ## Setting up a Source
 Once you've uploaded or skipped the upload, a new window will open. This is the *Deck Configuration*-window. In it you can change a source's *title*, *author* and *add*, *edit* and *remove* cards from or to it. Like with the sources before adding a card can be done by simply clicking the plus icon. Doing so will add a new interface to the current window that allows you to edit the new card.
 
-The *current owner*, *activation cost* and *duration* are special comboboxes. Their usage is fairly simple but if you have any questions about that, you can find more information ~~here~~.
+The *current owner*, *activation cost* and *duration* are special comboboxes. Their usage is fairly simple but if you have any questions about that, you can find more information [here](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Comboboxes).
 
-The *description* field accepts very simple markdown. For more details, check ~~here~~.
+The *description* field accepts very simple markdown. For more details, check [here](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Simple-Markdown).
 
 Changes are being saved as you make them so there is no need to click an extra button for it. If you click on the magnifying glass a *preview* of the card will open up, letting you see exactly what it will look like.
 
@@ -41,7 +41,7 @@ The usage / functionality of the deck differs slightly between player and gamema
 True for both sides though is, that when activating the module a little button appeared in the bottom left corner, between the list of players and the foundry hotbar. Let's call this the *control button*.
 
 ### Gamemaster
-When left clicking onto the *control button* you will receive an overview over all your players current hands. This view only shows you players who are allowed to have cards (see permissions for more info) but it will also show you all players that currently don't have any cards. To switch between players, simply click their name in the top bar.
+When left clicking onto the *control button* you will receive an overview over all your players current hands. This view only shows you players who are allowed to have cards (see [Permissions](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Permissions) for more info) but it will also show you all players that currently don't have any cards. To switch between players, simply click their name in the top bar.
 
 In this view you as the gamemaster are also shown the buttons *show card*, *pass card* and *take card*. *Show Card* opens a new window that lets you decide which players should be shown the currently selected card. This will only open a preview, so players who are selected won't be able to use the card. It is simply for sharing knowledge about the contents of a card. *Pass Card* will let you move a card from one player to another. And *Take Card* will take the card away from the player and return it to the deck.
 
@@ -63,4 +63,4 @@ Upon clicking *Use Card* all users currently in game (gamemaster and players ali
 Additionally if players right click the *control button* and the gamemaster has set up their permissions accordingly, a context menu will open. At a maximum they can see two choices: *View Deck* and *Player Hands*. *View Deck* is identical to the gamemaster version described above. *Player Hands* is similar to the gamemaster viewing all players' hands though without the added functionality of showing, passing or using/taking a card.
 
 ## End Note
-That concludes the current functionality of the *Mildly Magical Inspiration* Module. If you have any more questions check out the [FAQ](//placeholder). If you find a bug, please help improve the module by reporting it [here](https://github.com/EvaTheDM/mildly-magical-inspiration/issues/new?assignees=EvaTheDM&labels=bug&template=bug_report.md&title=%5BBUG%5D). If there is a feature you'd like to see in the future and you haven't seen it being planned [here](https://github.com/EvaTheDM/mildly-magical-inspiration/projects/1) or having been suggested [here](https://github.com/EvaTheDM/mildly-magical-inspiration/labels/enhancement) then feel free to suggest it yourself [here](https://github.com/EvaTheDM/mildly-magical-inspiration/issues/new?assignees=EvaTheDM&labels=enhancement&template=feature_request.md&title=%5BFEATURE%5D)!
+That concludes the current functionality of the *Mildly Magical Inspiration* Module. If you have any more questions check out the [FAQ](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/FAQ). If you find a bug, please help improve the module by reporting it [here](https://github.com/EvaTheDM/mildly-magical-inspiration/issues/new?assignees=EvaTheDM&labels=bug&template=bug_report.md&title=%5BBUG%5D). If there is a feature you'd like to see in the future and you haven't seen it being planned [here](https://github.com/EvaTheDM/mildly-magical-inspiration/projects/1) or having been suggested [here](https://github.com/EvaTheDM/mildly-magical-inspiration/labels/enhancement) then feel free to suggest it yourself [here](https://github.com/EvaTheDM/mildly-magical-inspiration/issues/new?assignees=EvaTheDM&labels=enhancement&template=feature_request.md&title=%5BFEATURE%5D)!
