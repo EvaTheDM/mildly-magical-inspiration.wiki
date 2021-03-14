@@ -4,7 +4,8 @@ Welcome to the mildly-magical-inspiration wiki! You require detailed instruction
 
 # Table of Contents
 1. [Getting Started](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Getting-Started)
-2. [Simple Markdown](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Simple-Markdown)
-3. [Comboboxes](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Comboboxes)
-4. [Permissions](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Permissions)
-5. [FAQ](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/FAQ)
+0. [Simple Markdown](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Simple-Markdown)
+0. [Comboboxes](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Comboboxes)
+0. [Permissions](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Permissions)
+0. [Creating a Source-File](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/Creating-Sources)
+0. [FAQ](https://github.com/EvaTheDM/mildly-magical-inspiration/wiki/FAQ)
